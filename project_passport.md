@@ -1,6 +1,6 @@
 # Паспорт проекта: агент поддержки магазина курсов
 
-Состояние на 18 декабря 2026 года. Репозиторий: [aabbasovv/LCML](https://github.com/aabbasovv/LCML), коммит `<хеш>`. Как все запустить, описано в [README](README.md).
+Состояние на 18 декабря 2026 года. Репозиторий: [aabbasovv/LCML](https://github.com/aabbasovv/LCML), коммит [1a50de4](https://github.com/aabbasovv/LCML/commit/1a50de446a6479b894db570a1d2980521a1146f1). Как все запустить, описано в [README](README.md).
 
 ## Задача
 
