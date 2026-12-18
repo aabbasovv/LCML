@@ -1,0 +1,9 @@
+*.sh text eol=lf
+*.py text eol=lf
+eval/*.py -text !eol
+agent/*.py -text !eol whitespace=cr-at-eol
+eval/*.py whitespace=cr-at-eol
+data/* -text
+eval/*.jsonl -text
+eval/rubric.md -text
+artifacts/**/*.jsonl -text whitespace=cr-at-eol

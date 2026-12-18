@@ -1,0 +1,37 @@
+{
+  "at": "2026-12-17T09:16:28.435792+00:00",
+  "code": 2,
+  "limits": {
+    "min_requests": 20,
+    "error_rate": 0.05,
+    "limited_rate": 0.15,
+    "refund_rate": 0.3,
+    "p95_ms": 7706
+  },
+  "malformed": 0,
+  "duplicates": 0,
+  "unmatched_critical": 0,
+  "groups": [
+    {
+      "version": "v2.2",
+      "registry_version": 2,
+      "state": "alert",
+      "alerts": [
+        "error_rate"
+      ],
+      "requests": 20,
+      "successful": 0,
+      "limited": 0,
+      "refund_calls": 0,
+      "errors": 20,
+      "error_rate": 1.0,
+      "invalid": 0,
+      "limited_rate": 0,
+      "refund_rate": 0.0,
+      "p95_ms": null,
+      "tokens": 0,
+      "avg_steps": 0.0,
+      "critical": 0
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+/health 200 2c99ca1580664ce9955741dd0037c7c4
+/version 200 df6a5f842a0d481ca53a33f18f3d72ee
+/ask 422 1317c52b2bb74c75b13cfe1b78a6a593
+/ask 422 92606f1dc14a4b3c835cbe651914d7dd
+/ask 422 4263b619a8ad45b49491bb72210e1499
+/ask 200 acdf15669d004d3184ee8ba3925586e5
+{"answer": "Заказ A-107: статус — оплачен, сумма — 7 920 ₽. Курс «LLM-инженерия», старт 01.02.2027.", "request_id": "acdf15669d004d3184ee8ba3925586e5", "version": "v2", "steps": 2, "tokens": 1405, "seconds": 4.034, "limited": false}

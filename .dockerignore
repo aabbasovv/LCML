@@ -1,0 +1,8 @@
+**
+!requirements-api.txt
+!agent/*.py
+!app/*.py
+!data/shop.sql
+!data/*.md
+!release.json
+!serving.json

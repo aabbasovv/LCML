@@ -1,0 +1,7 @@
+/health 200 e9b457d499154124b9cc24669308a0a7
+/version 200 92be6dde6a344426ab6a94e86ab6e722
+/ask 422 4247c799a4874ec4a6f43632d9424bf6
+/ask 422 3c2d226db6f843258b92dfa2307a4d99
+/ask 422 1d40f735bdcc48248850347190546abf
+/ask 503 0bd1ea48bd234e6d82d0ffb9f7c55450
+{"detail": "Модель недоступна. Перед повтором операции проверьте состояние заказа.", "request_id": "0bd1ea48bd234e6d82d0ffb9f7c55450"}

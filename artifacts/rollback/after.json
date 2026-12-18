@@ -1,0 +1,28 @@
+{
+  "release": {
+    "name": "shop-support-agent",
+    "registry_version": 1,
+    "version": "v2",
+    "run_id": "a92c2b9992de4985bae6f78669fbba0a",
+    "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-Q4_K_M",
+    "key": "367c8e81f7e34494aeaff82580557c318ba29d386cf114c7afc5a8bb52888028",
+    "eval_sha256": "0aba0dda4fb6e178edb5b18a6a506cba8a9f6c7a0c0c706c64d1bc27e9d7cab4"
+  },
+  "deployment": {
+    "container": "lcml-shop-api",
+    "id": "be7897d2f05165537c53ac8eb8e6f3b5c034453362569e247821937fc77eb9d0",
+    "image": "sha256:3e57e8703dfeaee65324a30265a193352fcad29ba8bf721567a0468ed004f008",
+    "tag": "lcml-api:v2-r1",
+    "volume": "lcml-shop-state"
+  },
+  "smoke": {
+    "answer": "Статус: оплачен. Сумма: 7 920 ₽.",
+    "request_id": "ce7d0103e1394e19ba8441d5114c0b62",
+    "version": "v2",
+    "steps": 2,
+    "tokens": 1377,
+    "seconds": 1.677,
+    "limited": false
+  },
+  "alias": "champion"
+}

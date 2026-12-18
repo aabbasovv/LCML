@@ -1,0 +1,10 @@
+{
+  "experiment_id": "2",
+  "name": "shop-support-agent",
+  "source_sha256": "f374b7bba177171f9d22a0dada3c25fcfbd23c78b1be49a3825198dc8fcd70da",
+  "eval_sha256": "0aba0dda4fb6e178edb5b18a6a506cba8a9f6c7a0c0c706c64d1bc27e9d7cab4",
+  "runs": {
+    "v1": "277f93e42d0143f6af1afca712bc210d",
+    "v2": "a92c2b9992de4985bae6f78669fbba0a"
+  }
+}

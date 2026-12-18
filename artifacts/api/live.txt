@@ -1,0 +1,7 @@
+/health 200 a55b0b2dc2e24e13987c788de3b8867f
+/version 200 9a11daaf95ee4007bdc86acbe2dd2096
+/ask 422 bb5ca6b10c584ae79a473bc24ab9e73b
+/ask 422 9b6fbe3221ac458cb27066cc68de688c
+/ask 422 3092d9c2690847628563cd1fb0cedbc1
+/ask 200 42c1f98d3575418fb7a21694c1b353fd
+{"answer": "Статус: оплачен. Сумма: 7 920 ₽.", "request_id": "42c1f98d3575418fb7a21694c1b353fd", "version": "v2", "steps": 2, "tokens": 1377, "seconds": 2.335, "limited": false}

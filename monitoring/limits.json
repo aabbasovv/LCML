@@ -1,0 +1,7 @@
+{
+  "min_requests": 20,
+  "error_rate": 0.05,
+  "limited_rate": 0.15,
+  "refund_rate": 0.30,
+  "p95_ms": 7706
+}

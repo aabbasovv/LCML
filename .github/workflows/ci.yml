@@ -1,0 +1,53 @@
+name: Shop API
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      candidate:
+        description: "Optional negative gate check (empty uses release.json)"
+        type: choice
+        options: [release, v1, v2.1, v3_bad]
+        default: release
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: requirements-api.txt
+      - run: python -m pip install -r requirements-api.txt
+      - run: python -m unittest discover -s tests -v
+      - run: python -m eval.verify artifacts/eval/full01
+      - name: Quality gate
+        env:
+          CANDIDATE: ${{ inputs.candidate || 'release' }}
+        run: |
+          if [[ "$CANDIDATE" == release ]]; then
+            python -m scripts.release_gate
+          else
+            python -m scripts.release_gate --candidate "$CANDIDATE"
+          fi
+      - name: Build and smoke-test with model unavailable
+        run: |
+          tag="lcml-api:${GITHUB_SHA:0:12}"
+          docker build -t "$tag" .
+          docker run -d --name api --read-only --tmpfs /state:uid=65534,gid=65534 -e LLM_BASE_URL=http://127.0.0.1:1/v1 -p 127.0.0.1:18000:8000 "$tag"
+          trap 'docker logs api; docker stop api' EXIT
+          python -m scripts.api_smoke --url http://127.0.0.1:18000 --offline
+      - name: Package verified image
+        if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/')
+        run: docker save "lcml-api:${GITHUB_SHA:0:12}" | gzip > lcml-api.tar.gz
+      - name: Upload release archive
+        uses: actions/upload-artifact@v4
+        if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/')
+        with:
+          name: lcml-api-${{ github.sha }}
+          path: lcml-api.tar.gz
+          if-no-files-found: error

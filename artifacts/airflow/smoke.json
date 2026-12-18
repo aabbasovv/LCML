@@ -1,0 +1,33 @@
+{
+  "release": {
+    "name": "shop-support-agent",
+    "registry_version": 1,
+    "version": "v2",
+    "run_id": "a92c2b9992de4985bae6f78669fbba0a",
+    "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-Q4_K_M",
+    "key": "367c8e81f7e34494aeaff82580557c318ba29d386cf114c7afc5a8bb52888028",
+    "eval_sha256": "0aba0dda4fb6e178edb5b18a6a506cba8a9f6c7a0c0c706c64d1bc27e9d7cab4"
+  },
+  "versions": 1,
+  "smoke": {
+    "answer": "Возврат по A-107 оформлен на 7920 ₽. Срок — 5–10 рабочих дней.",
+    "steps": 3,
+    "tokens": 2419,
+    "trace": [
+      "check_refund",
+      "create_refund"
+    ],
+    "limited": false,
+    "seconds": 2.533,
+    "events": [
+      {
+        "tool": "check_refund",
+        "ok": true
+      },
+      {
+        "tool": "create_refund",
+        "ok": true
+      }
+    ]
+  }
+}

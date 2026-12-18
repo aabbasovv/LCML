@@ -1,0 +1,19 @@
+{
+  "deployment": {
+    "container": "lcml-shop-candidate",
+    "id": "d3df7800b270301f0678aee6742754c58c77ec564cf0a87c311e4551ed19bca4",
+    "image": "sha256:3f4490564fad8e92796c2544124741a7a2c2f2735072a945edf5dd35425fd03a",
+    "tag": "lcml-api:v2.2-r2",
+    "volume": "lcml-shop-state"
+  },
+  "release": {
+    "name": "shop-support-agent",
+    "registry_version": 2,
+    "version": "v2.2",
+    "run_id": "c517d4e59e414e608285a5cdb593afb9",
+    "model": "unsloth/Qwen4-35B-A3B-GGUF:UD-Q4_K_M",
+    "key": "3bc9fd9392da4538cdb58128af017c6f0fd331333312359c8e44c0f7e9798f1b",
+    "eval_sha256": "0aba0dda4fb6e178edb5b18a6a506cba8a9f6c7a0c0c706c64d1bc27e9d7cab4"
+  },
+  "fault": "Unreachable LLM_BASE_URL in candidate only"
+}

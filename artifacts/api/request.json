@@ -1,0 +1,1 @@
+{"ts": "2026-12-16T21:24:06.369370+00:00", "request_id": "42c1f98d3575418fb7a21694c1b353fd", "version": "v2", "registry_version": 1, "route": "/ask", "status": 200, "latency_ms": 2337.29, "steps": 2, "tokens": 1377, "limited": false, "tools": ["get_order"]}

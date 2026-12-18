@@ -1,0 +1,12 @@
+{
+  "run_id": "manual__2026-12-17T09:51:30.799494+00:00",
+  "version": "v1",
+  "key": "dec17",
+  "state": "failed",
+  "tasks": {
+    "evaluate": "success",
+    "prepare": "success",
+    "publish": "upstream_failed",
+    "validate": "failed"
+  }
+}
